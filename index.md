@@ -56,7 +56,7 @@
 
 ### Setting Up
 
-1. Navigate to your `Counter-Strike Global Offensive/at/scripts/` folder.
+1. Navigate to your `Counter-Strike Global Offensive/auspicious/scripts/` folder.
 2. Create a new `.lua` file (e.g., `my_script.lua`).
 3. In-game, open the **Config** tab and click **Refresh** to update the script list.
 4. Select your script and click **Load**.
@@ -157,7 +157,7 @@ local ticks = to_ticks(time)
 |----------|----------|----------------------|
 | `time`   | `number` | Time in seconds.     |
 
-**Returns:** `number` � The equivalent tick count.
+**Returns:** `number`   The equivalent tick count.
 
 ---
 
@@ -173,7 +173,7 @@ local time = to_time(ticks)
 |----------|----------|------------------|
 | `ticks`  | `number` | Tick count.      |
 
-**Returns:** `number` � The equivalent time in seconds.
+**Returns:** `number`   The equivalent time in seconds.
 
 ---
 
@@ -681,7 +681,7 @@ local content = files.read(path)
 |----------|----------|--------------------|
 | `path`   | `string` | Path to the file.  |
 
-**Returns:** `string` � File contents, or `""` if the file does not exist.
+**Returns:** `string`   File contents, or `""` if the file does not exist.
 
 ---
 
@@ -796,7 +796,7 @@ render.camera_angles(qangle(0, 90, 0))        -- set
 |-----------|-----------|------------------------------------|
 | `angles`  | `qangle?` | Optional. If provided, sets angles.|
 
-**Returns:** `qangle` � The current (or previous) camera angles.
+**Returns:** `qangle`   The current (or previous) camera angles.
 
 ---
 
@@ -824,7 +824,7 @@ local screen = render.world_to_screen(world_pos)
 |-------------|----------|------------------------------|
 | `world_pos` | `vector` | The 3D world position.       |
 
-**Returns:** `vector` � 2D screen position (x, y), or `nil` if off-screen.
+**Returns:** `vector`   2D screen position (x, y), or `nil` if off-screen.
 
 ---
 
@@ -1058,7 +1058,7 @@ render.circle_outline(center, col, radius [, start_deg, pct, thickness])
 | `col`       | `color`   | Outline color.                                 |
 | `radius`    | `number`  | Circle radius.                                 |
 | `start_deg` | `number?` | Optional. Starting angle in degrees.           |
-| `pct`       | `number?` | Optional. Fraction of circle to draw (0�1).    |
+| `pct`       | `number?` | Optional. Fraction of circle to draw (0 1).    |
 | `thickness` | `number?` | Optional. Line thickness.                      |
 
 ---
@@ -1367,7 +1367,7 @@ local success = utils.precache_model(model_path)
 |--------------|----------|-----------------------|
 | `model_path` | `string` | Path to the model.    |
 
-**Returns:** `boolean` � `true` if successfully precached.
+**Returns:** `boolean`   `true` if successfully precached.
 
 ---
 
@@ -1471,7 +1471,7 @@ local response = network.get(url [, headers, callback])
 | `headers`  | `table?`    | Optional. Table of `{ ["Header-Name"] = "value" }` pairs.                     |
 | `callback` | `function?` | Optional. If provided, the request is asynchronous and the callback receives the response. |
 
-**Returns:** `string` � The response body (synchronous mode).
+**Returns:** `string`   The response body (synchronous mode).
 
 ---
 
@@ -1634,7 +1634,7 @@ Returns a list of all currently active keybinds.
 local binds = ui.get_binds()
 ```
 
-**Returns:** `table[]` � Each entry has:
+**Returns:** `table[]`   Each entry has:
 
 | Field  | Type     | Description         |
 |--------|----------|---------------------|
@@ -2037,7 +2037,7 @@ local kb = keybinds.find(id)
 |----------|----------|--------------------------|
 | `id`     | `string` | Keybind identifier.      |
 
-**Returns:** `table` with fields `key`, `mode`, `show_in_list`, `active` � or `nil` if not found.
+**Returns:** `table` with fields `key`, `mode`, `show_in_list`, `active`   or `nil` if not found.
 
 ---
 
@@ -2123,10 +2123,10 @@ local c = color(255, 128, 64, 200)    -- r=255, g=128, b=64, a=200
 
 | Field | Type     | Description       |
 |-------|----------|-------------------|
-| `r`   | `number` | Red (0�255).      |
-| `g`   | `number` | Green (0�255).    |
-| `b`   | `number` | Blue (0�255).     |
-| `a`   | `number` | Alpha (0�255).    |
+| `r`   | `number` | Red (0 255).      |
+| `g`   | `number` | Green (0 255).    |
+| `b`   | `number` | Blue (0 255).     |
+| `a`   | `number` | Alpha (0 255).    |
 
 **Methods:**
 
@@ -2134,8 +2134,8 @@ local c = color(255, 128, 64, 200)    -- r=255, g=128, b=64, a=200
 |------------------------------|-------------|----------------------------------------------|
 | `c:as_int32()`               | `number`    | Color as a 32-bit integer.                   |
 | `c:as_fraction()`            | `table`     | Color as float fractions [0, 1].             |
-| `c:alpha_modulate(alpha)`    | `color`     | Returns a copy with modified alpha (0�255).  |
-| `c:alpha_modulatef(alpha)`   | `color`     | Returns a copy with modified alpha (0�1).    |
+| `c:alpha_modulate(alpha)`    | `color`     | Returns a copy with modified alpha (0 255).  |
+| `c:alpha_modulatef(alpha)`   | `color`     | Returns a copy with modified alpha (0 1).    |
 | `c:lerp(other, weight)`      | `color`     | Linear interpolation toward `other`.         |
 | `c:clone()`                  | `color`     | Returns a copy of this color.                |
 
